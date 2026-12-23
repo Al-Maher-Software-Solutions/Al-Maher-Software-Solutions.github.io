@@ -1,2 +1,148 @@
-# Al-Maher-Software-Solutions.github.io
-Official website of Al-Maher Software Solutions.
+<div align="center">
+
+<img src="https://img.shields.io/badge/AL--MAHER-SOFTWARE_SOLUTIONS-197AFF?style=for-the-badge&logo=github&logoColor=white" alt="Al-Maher Software Solutions" />
+
+# Al-Maher Software Solutions
+
+### Smart Desktop Solutions for Modern Businesses
+
+The official website of Al-Maher Software Solutions — presenting our company, software products, and official download channels.
+
+[![Website](https://img.shields.io/badge/Official%20Website-197AFF?style=flat-square&logo=googlechrome&logoColor=white)](https://al-maher-software-solutions.github.io/)
+[![Platform](https://img.shields.io/badge/Platform-Web-197AFF?style=flat-square&logo=googlechrome&logoColor=white)](#)
+[![Hosting](https://img.shields.io/badge/Hosted%20on-GitHub%20Pages-197AFF?style=flat-square&logo=githubpages&logoColor=white)](https://pages.github.com/)
+
+</div>
+
+---
+
+## About the Website
+
+This repository hosts the published website of **Al-Maher Software Solutions**. The website is the company's public online presence and a central place for visitors to learn about the company, explore its desktop software, review product information, and reach the official support channels.
+
+The site is built with **React** and **Vite**. This repository is used for publishing the production-ready static build generated from the website project. It is not the source-code repository for the company's desktop applications.
+
+## What You Can Find on the Website
+
+| Section | Purpose |
+|:--|:--|
+| **Company Overview** | Introduces Al-Maher Software Solutions, its identity, and its focus on practical desktop business software. |
+| **Product Catalogue** | Presents the company's available software products in a clear, organized format. |
+| **Product Details** | Provides a dedicated details page for each product, with its description, capabilities, and relevant commercial information. |
+| **Downloads** | Directs visitors to official product installers and release information. |
+| **Contact** | Provides direct contact by email and links to the company's official social channels. |
+| **Policies & Support Information** | Provides access to relevant licensing, warranty, and support information. |
+
+## Featured Product
+
+### Al-Maher Sales & Accounting
+
+A Windows desktop business-management application that helps businesses organize sales, purchases, products, inventory, and accounting activities.
+
+- **Product page:** Available through the website's product catalogue.
+- **Latest release:** [`v1.0.0` and newer releases](https://github.com/Al-Maher-Software-Solutions/Al-Maher-Sales-Accounting-Downloads/releases/latest)
+- **Release history:** [View all releases](https://github.com/Al-Maher-Software-Solutions/Al-Maher-Sales-Accounting-Downloads/releases)
+- **Direct installer:** [Download the latest Windows installer](https://github.com/Al-Maher-Software-Solutions/Al-Maher-Sales-Accounting-Downloads/releases/latest/download/Al-Maher_Sales_Accounting_Setup.exe)
+
+The direct installer URL points to the latest published release. Keep the installer asset filename consistent when publishing future versions so the website's download link does not need to change:
+
+```text
+Al-Maher_Sales_Accounting_Setup.exe
+```
+
+## Technology
+
+| Technology | Role |
+|:--|:--|
+| **React** | Component-based user interface. |
+| **Vite** | Development tooling and production build. |
+| **HTML, CSS, JavaScript** | Website structure, presentation, and client-side behavior. |
+| **GitHub Pages** | Static website hosting. |
+
+The hosted website consists of static production files. A Node.js runtime or application server is not required to serve the published build through GitHub Pages.
+
+## Repository and Deployment
+
+This repository is intended for the **production website files**, not day-to-day source development.
+
+The deployment process is deliberately manual:
+
+1. Make and test website changes in the separate React/Vite source project.
+2. Create a fresh production build using the project's configured build command.
+3. Open the generated `dist` directory.
+4. Upload the **contents of `dist`** to the root of this repository. Do not upload the `dist` directory as an extra parent folder.
+5. Keep `README.md` at the repository root. The website entry file (normally `index.html`) and generated asset folders must also be at the root level.
+6. Commit the changes to the `main` branch.
+7. GitHub Pages publishes the updated static files from the configured branch and root directory.
+
+### Expected Repository Layout
+
+The exact generated asset names can change between builds. The important requirement is that the generated entry page and its referenced assets remain together at the repository root.
+
+```text
+repository-root/
+├── index.html
+├── assets/              # Generated CSS, JavaScript, fonts, and other assets
+├── images/              # Only if included in the production build
+├── product.html         # If emitted by the current build
+└── README.md
+```
+
+Only include folders and files that are actually generated by the current `dist` build. Do not create empty example folders just to match this illustration.
+
+### GitHub Pages Configuration
+
+In the repository settings, configure:
+
+- **Build and deployment:** Deploy from a branch
+- **Branch:** `main`
+- **Folder:** `/(root)`
+
+After the first deployment, the website is expected to be available at:
+
+[`https://al-maher-software-solutions.github.io/`](https://al-maher-software-solutions.github.io/)
+
+The URL becomes active after GitHub Pages is enabled and the deployment completes. If a custom domain is configured later, update the website URL in this document.
+
+## Brand and Content Guidelines
+
+To keep the company's online presence consistent:
+
+- Use the official Al-Maher brand identity and primary blue **`#197AFF`**.
+- Keep product names, descriptions, version numbers, and prices consistent with the information approved for each product.
+- Use official product screenshots and original brand assets only.
+- Link downloads to the corresponding official GitHub Releases repository.
+- Keep email, social-media, and support links current.
+- Do not publish customer information, license files, private keys, passwords, signing certificates, or other confidential material in this public repository.
+
+## Official Downloads and Company Channels
+
+| Channel | Official link |
+|:--|:--|
+| **Software Catalog** | [Al-Maher Software Catalog](https://github.com/Al-Maher-Software-Solutions/Al-Maher-Software-Catalog) |
+| **Sales & Accounting Releases** | [GitHub Releases](https://github.com/Al-Maher-Software-Solutions/Al-Maher-Sales-Accounting-Downloads/releases) |
+| **Email** | [almaher.software.sy@gmail.com](mailto:almaher.software.sy@gmail.com) |
+| **LinkedIn** | [Al-Maher Software Solutions](https://www.linkedin.com/company/almaher-software-solutions) |
+| **YouTube** | [Al-Maher Software Solutions](https://www.youtube.com/@Al-MaherSoftwareSolutions) |
+| **Instagram** | [@almaher.soft](https://www.instagram.com/almaher.soft/) |
+| **Facebook** | [Al-Maher Software Solutions](https://www.facebook.com/profile.php?id=61596852182213) |
+| **X** | [@Almaher__Soft](https://x.com/Almaher__Soft) |
+
+## Ownership
+
+The website's company identity, product names, written content, and brand assets belong to **Al-Maher Software Solutions**, unless otherwise stated. Product names and trademarks remain the property of their respective owners.
+
+This repository publishes the company's website. It does not grant permission to copy, redistribute, modify, or commercially use Al-Maher's brand assets or proprietary product materials.
+
+---
+
+<div align="center">
+
+**Al-Maher Software Solutions**  
+*Smart Desktop Solutions for Modern Businesses*
+
+[Official Website](https://al-maher-software-solutions.github.io/) · [Software Catalog](https://github.com/Al-Maher-Software-Solutions/Al-Maher-Software-Catalog) · [Contact](mailto:almaher.software.sy@gmail.com)
+
+© 2026 Al-Maher Software Solutions. All rights reserved.
+
+</div>
